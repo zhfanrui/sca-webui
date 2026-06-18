@@ -1,0 +1,31 @@
+# Core API
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart
+python-dotenv
+pyyaml
+
+# Data Science & Analysis
+scanpy>=1.10.0
+anndata>=0.10.0
+numpy<2.2.0  # Common in single-cell environments
+pandas
+pyarrow>=15.0.0  # parquet/parquet.gz support
+scipy
+pydantic-settings
+pydantic>=2.0
+
+# Analysis Extensions
+leidenalg      # for clustering
+python-igraph  # for clustering
+scikit-misc    # for seurat_v3 HVG selection
+h5py           # for HDF5 support
+umap-learn     # for dimensional reduction
+scikit-learn
+zarr           # for alternative storage
+gseapy         # enrichment analysis via Enrichr
+
+# Utilities
+tqdm
+natsort
+session-info

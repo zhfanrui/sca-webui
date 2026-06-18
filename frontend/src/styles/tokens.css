@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Core Palette System */
+
+  /* Primary (Indigo) */
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-soft: #eef2ff;
+  --color-primary-border: #c7d2fe;
+  --color-primary-dark: #3730a3;
+
+  /* Neutral (Slate/Grays) */
+  --color-neutral-50: #f8fafc;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+
+  /* Success (Green) */
+  --color-success: #10b981;
+  --color-success-hover: #059669;
+  --color-success-soft: #f0fdf4;
+  --color-success-border: #bbf7d0;
+  --color-success-dark: #166534;
+
+  /* Danger (Red) */
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+  --color-danger-soft: #fef2f2;
+  --color-danger-border: #fee2e2;
+  --color-danger-dark: #991b1b;
+
+  /* Warning (Amber) */
+  --color-warning: #f59e0b;
+  --color-warning-hover: #d97706;
+  --color-warning-soft: #fffbeb;
+  --color-warning-border: #fde68a;
+  --color-warning-dark: #92400e;
+
+  /* Info (Blue) */
+  --color-info: #3b82f6;
+  --color-info-hover: #2563eb;
+  --color-info-soft: #eff6ff;
+  --color-info-border: #bfdbfe;
+  --color-info-dark: #1e40af;
+
+  /* Functional Mappings */
+  --primary: var(--color-primary);
+  --primary-hover: var(--color-primary-hover);
+  --primary-light: var(--color-primary-soft);
+
+  --secondary: var(--color-neutral-500);
+  --secondary-hover: var(--color-neutral-600);
+
+  --success: var(--color-success);
+  --danger: var(--color-danger);
+  --danger-hover: var(--color-danger-hover);
+  --warning: var(--color-warning);
+  --info: var(--color-info);
+
+  --bg-main: var(--color-neutral-50);
+  --bg-card: #ffffff;
+
+  --text-main: var(--color-neutral-900);
+  --text-muted: var(--color-neutral-500);
+  --text-light: var(--color-neutral-400);
+
+  --border: var(--color-neutral-200);
+  --border-strong: var(--color-neutral-300);
+  --border-focus: var(--color-primary-border);
+
+  /* Shadows & Transitions */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layout and Sizing */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  --font-size-2xs: 0.72rem;
+  --font-size-xs: 0.75rem;
+  --font-size-xs-plus: 0.78rem;
+  --font-size-sm: 0.85rem;
+  --font-size-sm-plus: 0.875rem;
+  --font-size-md: 0.9rem;
+  --font-size-lg: 0.95rem;
+  --font-size-caption: 0.8rem;
+  --font-size-xl: 1.1rem;
+  --font-size-2xl: 1.25rem;
+  --font-size-3xl: 1.75rem;
+
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.35;
+  --line-height-base: 1.5;
+  --line-height-relaxed: 1.65;
+
+  --font-size-body: var(--font-size-md);
+  --font-size-body-sm: var(--font-size-sm);
+  --font-size-body-xs: var(--font-size-xs);
+
+  --font-size-h1: var(--font-size-3xl);
+  --font-size-h2: var(--font-size-2xl);
+  --font-size-h3: var(--font-size-xl);
+  --font-size-h4: var(--font-size-lg);
+  --font-size-h5: var(--font-size-md);
+  --font-size-h6: var(--font-size-sm-plus);
+
+  --font-weight-heading: 600;
+  --font-weight-body: 400;
+  --font-weight-label: 500;
+
+  --control-height-sm: 2rem;
+  --control-height-md: 2.5rem;
+}

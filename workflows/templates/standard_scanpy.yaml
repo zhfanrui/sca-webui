@@ -1,0 +1,50 @@
+# Standard Scanpy Workflow Template
+# This template defines the standard single-cell RNA-seq analysis pipeline
+
+version: "1.0"
+project_name: "standard_scanpy"
+created_at: "2024-01-01T00:00:00"
+
+data:
+  file_path: ""
+  format: "h5ad"
+  n_cells: 0
+  n_genes: 0
+
+pipeline:
+  - step: "qc"
+    name: "Quality Control"
+    params:
+      min_cells: 3
+      min_genes: 200
+      mt_prefix: "MT-"
+      max_genes: 2500
+      max_mt_percent: 5
+
+  - step: "normalize"
+    name: "Normalization"
+    params:
+      target_sum: 100000
+      log_transform: true
+      hvg: true
+      min_mean: 0.0125
+      max_mean: 3
+      min_disp: 0.5
+
+  - step: "pca"
+    name: "PCA"
+    params:
+      n_comps: 50
+
+  - step: "umap"
+    name: "UMAP & Clustering"
+    params:
+      n_neighbors: 10
+      n_pcs: 40
+      resolution: 1.0
+      min_dist: 0.5
+
+visualization:
+  default_embedding: "umap"
+  color_by: "leiden"
+  palette: "tab20"
